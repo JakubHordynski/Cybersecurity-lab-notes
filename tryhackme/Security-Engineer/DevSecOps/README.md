@@ -40,3 +40,17 @@
   - Completed Intro to IaC, covering the core concepts and principles of defining and provisioning infrastructure through code.
   - Completed On-Premises IaC, exploring security guidance and defensive practices for on-premises IaC deployments.
   - Completed Cloud-based IaC, learning how to securely manage cloud deployments using Infrastructure as Code tooling.
+
+## Learning Path Completion: DevSecOps
+- **Status:** 100% Completed (5 December 2026)
+- **Platform:** TryHackMe
+- **Credential:** DevSecOps Learning Path Completion
+
+### Overview & Milestones
+Successfully completed all five sections of the TryHackMe DevSecOps track. This milestone consolidates practical engineering skills for embedding security directly into modern software delivery lifecycles—bridging secure development workflows, automated CI/CD pipeline hardening, containerised environments, and Infrastructure as Code (IaC) governance.
+
+### Consolidated Competencies
+- **Secure Software Development (SSDLC):** Integrated "Shift Left" security principles across the Software Development Lifecycle (SDLC), aligning DevOps velocity with structured security methodologies.
+- **CI/CD & Pipeline Security:** Hardened automated build and deployment workflows through credential hygiene, source code protection, dependency management, and automated Static and Dynamic Application Security Testing (SAST/DAST).
+- **Container & Orchestration Security:** Built, deployed, and hardened Docker containers and baseline Kubernetes clusters, identifying and mitigating common container misconfigurations and runtime vulnerabilities.
+- **Infrastructure as Code (IaC):** Applied security best practices to declarative infrastructure provisioning across both on-premises and cloud-based environments.
