@@ -22,3 +22,21 @@
   - Completed SAST, learning the fundamentals and role of Static Application Security Testing in identifying vulnerabilities early in source code.
   - Completed DAST, learning how Dynamic Application Security Testing evaluates running applications to uncover security flaws.
   - Completed Mother's Secret, applying practical code analysis to identify and exploit flaws in order to uncover hidden secrets.
+
+## 4. Container Security
+- **Status:** Completed (03 December 2026)
+- **Overview:** Exploration of containerisation technologies, their operational benefits, common container vulnerabilities, and practical hardening mechanisms for Docker and Kubernetes environments.
+- **Key Takeaways:**
+  - Completed Intro to Containerisation, learning about core containerisation technologies and their advantages in modern deployments.
+  - Completed Intro to Docker, practicing how to create, build, and deploy Docker containers.
+  - Completed Intro to Kubernetes, covering the fundamentals of cluster creation and baseline Kubernetes hardening.
+  - Completed Container Vulnerabilities, examining how common misconfigurations and security flaws within Docker containers can be exploited.
+  - Completed Container Hardening, learning how to implement security controls and defensive mechanisms to protect Docker containers.
+
+## 5. Infrastructure as Code
+- **Status:** Completed (05 December 2026)
+- **Overview:** Introduction to Infrastructure as Code (IaC) fundamentals and security best practices for managing both on-premises and cloud-based deployments as a DevSecOps engineer.
+- **Key Takeaways:**
+  - Completed Intro to IaC, covering the core concepts and principles of defining and provisioning infrastructure through code.
+  - Completed On-Premises IaC, exploring security guidance and defensive practices for on-premises IaC deployments.
+  - Completed Cloud-based IaC, learning how to securely manage cloud deployments using Infrastructure as Code tooling.
